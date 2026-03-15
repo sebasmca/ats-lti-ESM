@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Environment (no subir secretos)
+.env
+.env.local
+.env.*.local
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# NestJS
+backend/dist/
+
+# Prisma
+backend/node_modules/.prisma/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Cursor (estado local)
+.cursor/
+
+# Build / cache
+*.tsbuildinfo
+.next/
+.turbo/
+
+# Testing
+coverage/
+.nyc_output/
+
+# Docker (datos locales si se montan)
+# postgres_data se gestiona por volumen nombrado, no se ignora aquí
